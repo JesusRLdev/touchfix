@@ -1,0 +1,71 @@
+{
+    "inicio": {
+        "titulo": "Tu dispositivo en buenas manos",
+        "descripcion": "Soluciones rápidas para celulares, tablets, laptops y computadoras con calidad garantizada.",
+        "subtitulo": "Atención rápida",
+        "panel": "Reparamos equipos con diagnósticos claros y soporte cercano."
+    },
+    "contacto": {
+        "titulo": "Contacto",
+        "descripcion": "Estamos listos para ayudarte con tu equipo.",
+        "telefono": "+52 222 769 1950",
+        "whatsapp": "+52 222 769 1950"
+    },
+    "sucursales": [
+        {
+            "nombre": "Matriz",
+            "direccion": "avenida nacional, #8702-3 Local B puebla, Pue. México",
+            "telefono": "+52  222 769 1950",
+            "horario": "Lunes a Sábado: 09:00 AM - 8:00 PM y Domingo: 11:00 AM - 03:00 PM"
+        },
+        {
+            "nombre": "Sucursal 1",
+            "direccion": "Calle Alhelí 6337 Col. Bugambilias, Puebla, Pue. México",
+            "telefono": "+52  222 769 1950",
+            "horario": "Lunes a Viernes 10:00 AM - 7:00 PM, Sábado 10:00 AM - 5:00 PM y Domingo cerrado"
+        },
+        {
+            "nombre": "Sucursal 2",
+            "direccion": "Calle Reforma s/n Santa Martha Hidalgo, Puebla, México",
+            "telefono": "+52  222 769 1950",
+            "horario": "Lunes a Sábado 3:00pm a 8:00pm y Domingo cerrado"
+        }
+    ],
+    "servicios": [
+        {
+            "nombre": "Reparación de Celulares",
+            "descripcion": "Reparamos todo tipo de celulares, desde pantallas rotas hasta problemas de software.",
+            "icono": "bi-phone"
+        },
+        {
+            "nombre": "Reparación de Tablets",
+            "descripcion": "Ofrecemos servicios de reparación para tablets de todas las marcas.",
+            "icono": "bi-tablet"
+        },
+        {
+            "nombre": "Reparación de Laptops",
+            "descripcion": "Soluciones rápidas y efectivas para laptops, incluyendo reemplazo de piezas y optimización del sistema.",
+            "icono": "bi-laptop"
+        },
+        {
+            "nombre": "Reparación de Computadoras",
+            "descripcion": "Diagnóstico y reparación de computadoras de escritorio, incluyendo problemas de hardware y software.",
+            "icono": "bi-pc-display"
+        },
+        {
+            "nombre": "Cableado Estructurado",
+            "descripcion": "Instalación y mantenimiento de cableado de red, puntos de acceso y conexión estable para oficinas y hogares.",
+            "icono": "bi-hdd-network"
+        },
+        {
+            "nombre": "Desarrollo de Páginas Web",
+            "descripcion": "Diseño y desarrollo de sitios web modernos, rápidos y adaptables a tus necesidades.",
+            "icono": "bi-globe2"
+        },
+        {
+            "nombre": "Venta de Equipos de Cómputo",
+            "descripcion": "Venta de computadoras, laptops y accesorios tecnológicos con garantía y asesoría personalizada.",
+            "icono": "bi-laptop-fill"
+        }
+    ]
+}

@@ -84,6 +84,13 @@ main {
   font-weight: 700;
 }
 
+.actions {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin: 1rem 0 1.5rem;
+}
+
 .hero-panel {
   background: linear-gradient(135deg, var(--black), #222222);
   color: var(--white);
@@ -108,6 +115,19 @@ main {
 .card h3 {
   margin-bottom: 0.4rem;
   color: var(--accent-dark);
+}
+
+.service-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: var(--black);
+  color: var(--accent);
+  font-size: 1.3rem;
+  margin-bottom: 0.8rem;
 }
 
 .contact-card {
