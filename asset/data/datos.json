@@ -1,0 +1,44 @@
+{
+    "sucursales": [
+        {
+            "nombre": "Matriz",
+            "direccion": "avenida nacional, #8702-3 Local B puebla, Pue. México",
+            "telefono": "+1 555 123 456",
+            "horario": "Lunes a Viernes: 8:00 AM - 5:00 PM"
+        },
+        {
+            "nombre": "Sucursal 1",
+            "direccion": "Calle Principal 123, Ciudad",
+            "telefono": "+1 234 567 890",
+            "horario": "Lunes a Viernes: 9:00 AM - 6:00 PM"
+        },
+        {
+            "nombre": "Sucursal 2",
+            "direccion": "Avenida Secundaria 456, Ciudad",
+            "telefono": "+1 987 654 321",
+            "horario": "Lunes a Sábado: 10:00 AM - 7:00 PM"
+        }
+    ],
+    "servicios": [
+        {
+            "nombre": "Reparación de Celulares",
+            "descripcion": "Reparamos todo tipo de celulares, desde pantallas rotas hasta problemas de software.",
+            "precio": "$50 - $200"
+        },
+        {
+            "nombre": "Reparación de Tablets",
+            "descripcion": "Ofrecemos servicios de reparación para tablets de todas las marcas.",
+            "precio": "$60 - $250"
+        },
+        {
+            "nombre": "Reparación de Laptops",
+            "descripcion": "Soluciones rápidas y efectivas para laptops, incluyendo reemplazo de piezas y optimización del sistema.",
+            "precio": "$80 - $300"
+        },
+        {
+            "nombre": "Reparación de Computadoras",
+            "descripcion": "Diagnóstico y reparación de computadoras de escritorio, incluyendo problemas de hardware y software.",
+            "precio": "$100 - $400"
+        }
+    ]
+}
