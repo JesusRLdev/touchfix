@@ -24,6 +24,7 @@ async function renderSucursales() {
                 <p><strong>Dirección:</strong> ${sucursal.direccion}</p>
                 <p><strong>Teléfono:</strong> ${sucursal.telefono}</p>
                 <p><strong>Horario:</strong> ${sucursal.horario}</p>
+                <a class="text-link" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${sucursal.direccion}, ${sucursal.nombre}, Puebla, México`)}" target="_blank" rel="noopener noreferrer">Cómo llegar</a>
             </article>
         `).join('');
     } catch (error) {

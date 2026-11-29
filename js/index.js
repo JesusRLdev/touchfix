@@ -8,6 +8,13 @@ document.addEventListener('DOMContentLoaded', async () => {
     contacto: 'vistas/contacto.html'
   };
 
+  const pageTitles = {
+    inicio: 'Reparación de celulares y computadoras en Puebla | Touch Fix',
+    servicios: 'Servicios de reparación y soporte técnico en Puebla | Touch Fix',
+    sucursales: 'Sucursales Touch Fix en Puebla | Direcciones y horarios',
+    contacto: 'Contacto Touch Fix | WhatsApp y teléfono en Puebla'
+  };
+
   const dataResponse = await fetch('./assets/data/datos.json');
   const data = await dataResponse.json();
 
@@ -15,6 +22,7 @@ document.addEventListener('DOMContentLoaded', async () => {
     const response = await fetch(views[viewName]);
     const html = await response.text();
     app.innerHTML = html;
+    document.title = pageTitles[viewName];
 
     if (viewName === 'inicio') {
       document.getElementById('inicio-titulo').textContent = data.inicio.titulo;
@@ -24,14 +32,15 @@ document.addEventListener('DOMContentLoaded', async () => {
     }
 
     if (viewName === 'servicios') {
-      document.getElementById('servicios-titulo').textContent = 'Nuestros servicios';
-      document.getElementById('servicios-descripcion').textContent = 'Ofrecemos soluciones para mantener tus equipos funcionando correctamente.';
+      document.getElementById('servicios-titulo').textContent = 'Servicios de reparación y soluciones tecnológicas';
+      document.getElementById('servicios-descripcion').textContent = 'Reparamos celulares, tablets, laptops y computadoras. También ofrecemos cableado estructurado, desarrollo de páginas web y venta de equipos.';
       const list = document.getElementById('servicios-list');
       list.innerHTML = data.servicios.map((servicio) => `
         <article class="card">
           <div class="service-icon"><i class="bi ${servicio.icono}"></i></div>
           <h3>${servicio.nombre}</h3>
           <p>${servicio.descripcion}</p>
+          <a href="https://wa.me/522227691950" class="text-link" target="_blank" rel="noopener noreferrer">Consultar por WhatsApp</a>
         </article>
       `).join('');
     }
@@ -49,20 +58,30 @@ document.addEventListener('DOMContentLoaded', async () => {
       window.renderSucursales();
     }
 
-    app.querySelectorAll('.nav-link').forEach((link) => {
+    document.querySelectorAll('.nav-link').forEach((link) => {
       link.classList.toggle('active', link.dataset.view === viewName);
     });
+  }
+
+  function getCurrentView() {
+    const viewName = window.location.hash.slice(1);
+    return views[viewName] ? viewName : 'inicio';
   }
 
   document.addEventListener('click', (event) => {
     const link = event.target.closest('.nav-link');
     if (!link) return;
 
-    event.preventDefault();
     if (link.dataset.view) {
-      loadView(link.dataset.view);
+      event.preventDefault();
+      const viewName = link.dataset.view;
+      if (window.location.hash !== `#${viewName}`) {
+        window.history.pushState(null, '', `#${viewName}`);
+      }
+      loadView(viewName);
     }
   });
 
-  loadView('inicio');
+  window.addEventListener('popstate', () => loadView(getCurrentView()));
+  loadView(getCurrentView());
 });

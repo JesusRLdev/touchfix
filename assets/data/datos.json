@@ -1,13 +1,13 @@
 {
     "inicio": {
-        "titulo": "Tu dispositivo en buenas manos",
-        "descripcion": "Soluciones rápidas para celulares, tablets, laptops y computadoras con calidad garantizada.",
-        "subtitulo": "Atención rápida",
-        "panel": "Reparamos equipos con diagnósticos claros y soporte cercano."
+        "titulo": "Reparación de celulares, tablets, laptops y computadoras en Puebla",
+        "descripcion": "Revisamos tu equipo y te orientamos sobre opciones de reparación, mantenimiento y soporte para hogares y negocios.",
+        "subtitulo": "Atención para equipos y negocios",
+        "panel": "También ofrecemos cableado estructurado, desarrollo web y venta de equipos de cómputo."
     },
     "contacto": {
-        "titulo": "Contacto",
-        "descripcion": "Estamos listos para ayudarte con tu equipo.",
+        "titulo": "Contacta a Touch Fix",
+        "descripcion": "Escríbenos con el tipo de equipo, su marca y modelo, y la falla que presenta para orientarte sobre el siguiente paso.",
         "telefono": "+52 222 769 1950",
         "whatsapp": "+52 222 769 1950"
     },
@@ -34,37 +34,37 @@
     "servicios": [
         {
             "nombre": "Reparación de Celulares",
-            "descripcion": "Reparamos todo tipo de celulares, desde pantallas rotas hasta problemas de software.",
+            "descripcion": "Diagnóstico y reparación de celulares. Atendemos pantallas dañadas y fallas de software; consulta disponibilidad para tu modelo.",
             "icono": "bi-phone"
         },
         {
             "nombre": "Reparación de Tablets",
-            "descripcion": "Ofrecemos servicios de reparación para tablets de todas las marcas.",
+            "descripcion": "Revisión y reparación de tablets de distintas marcas. Cuéntanos el modelo y la falla para orientarte.",
             "icono": "bi-tablet"
         },
         {
             "nombre": "Reparación de Laptops",
-            "descripcion": "Soluciones rápidas y efectivas para laptops, incluyendo reemplazo de piezas y optimización del sistema.",
+            "descripcion": "Diagnóstico y reparación de laptops, incluyendo cambio de componentes y mantenimiento del sistema según el caso.",
             "icono": "bi-laptop"
         },
         {
             "nombre": "Reparación de Computadoras",
-            "descripcion": "Diagnóstico y reparación de computadoras de escritorio, incluyendo problemas de hardware y software.",
+            "descripcion": "Revisión de hardware y software para computadoras de escritorio, con opciones de reparación y mantenimiento.",
             "icono": "bi-pc-display"
         },
         {
             "nombre": "Cableado Estructurado",
-            "descripcion": "Instalación y mantenimiento de cableado de red, puntos de acceso y conexión estable para oficinas y hogares.",
+            "descripcion": "Instalación y mantenimiento de cableado estructurado, puntos de red y puntos de acceso para hogares y negocios.",
             "icono": "bi-hdd-network"
         },
         {
             "nombre": "Desarrollo de Páginas Web",
-            "descripcion": "Diseño y desarrollo de sitios web modernos, rápidos y adaptables a tus necesidades.",
+            "descripcion": "Diseño y desarrollo de páginas web adaptables a las necesidades de tu negocio o proyecto.",
             "icono": "bi-globe2"
         },
         {
             "nombre": "Venta de Equipos de Cómputo",
-            "descripcion": "Venta de computadoras, laptops y accesorios tecnológicos con garantía y asesoría personalizada.",
+            "descripcion": "Venta de computadoras, laptops y accesorios tecnológicos, con orientación para elegir el equipo que necesitas.",
             "icono": "bi-laptop-fill"
         }
     ]
