@@ -211,6 +211,18 @@ main {
   border-radius: 16px;
   padding: 1.25rem;
   box-shadow: 0 4px 14px rgba(16, 24, 40, 0.04);
+  overflow: hidden;
+}
+
+.card-image {
+  display: block;
+  width: calc(100% + 2.5rem);
+  max-width: none;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  margin: -1.25rem -1.25rem 1rem;
+  border-bottom: 1px solid var(--border);
+  background: #eef2f6;
 }
 
 .card h3 {
@@ -304,6 +316,32 @@ footer {
 
   main {
     padding: 1.25rem 1rem;
+  }
+
+  .hero h1 {
+    font-size: clamp(1.75rem, 9vw, 2.4rem);
+  }
+
+  .hero-copy > p:not(.eyebrow) {
+    font-size: 1rem;
+  }
+
+  .hero-image {
+    aspect-ratio: 16 / 10;
+  }
+
+  .actions .btn {
+    width: 100%;
+    text-align: center;
+  }
+
+  .section-page,
+  .hero {
+    border-radius: 16px;
+  }
+
+  .cards {
+    grid-template-columns: 1fr;
   }
 }
 

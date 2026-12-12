@@ -15,6 +15,13 @@ document.addEventListener('DOMContentLoaded', async () => {
     contacto: 'Contacto Touch Fix | WhatsApp y teléfono en Puebla'
   };
 
+  const pageDescriptions = {
+    inicio: 'Reparación de celulares, tablets, laptops y computadoras en Puebla. Diagnóstico, mantenimiento, cableado estructurado y soluciones web.',
+    servicios: 'Consulta todos los servicios de Touch Fix en Puebla: celulares, tablets, laptops, computadoras, cableado estructurado y páginas web.',
+    sucursales: 'Encuentra direcciones, teléfonos y horarios de las sucursales Touch Fix en Puebla y Santa Martha Hidalgo.',
+    contacto: 'Contáctanos por teléfono o WhatsApp para solicitar diagnóstico y orientación sobre la reparación de tu equipo.'
+  };
+
   const dataResponse = await fetch('./assets/data/datos.json');
   const data = await dataResponse.json();
 
@@ -23,6 +30,13 @@ document.addEventListener('DOMContentLoaded', async () => {
     const html = await response.text();
     app.innerHTML = html;
     document.title = pageTitles[viewName];
+    document.querySelector('meta[name="description"]').setAttribute('content', pageDescriptions[viewName]);
+    document.querySelector('meta[property="og:title"]').setAttribute('content', pageTitles[viewName]);
+    document.querySelector('meta[property="og:description"]').setAttribute('content', pageDescriptions[viewName]);
+    document.querySelector('meta[name="twitter:title"]').setAttribute('content', pageTitles[viewName]);
+    document.querySelector('meta[name="twitter:description"]').setAttribute('content', pageDescriptions[viewName]);
+    window.history.replaceState(null, '', `#${viewName}`);
+    document.getElementById('app').setAttribute('aria-busy', 'false');
 
     if (viewName === 'inicio') {
       document.getElementById('inicio-titulo').textContent = data.inicio.titulo;
@@ -37,6 +51,7 @@ document.addEventListener('DOMContentLoaded', async () => {
       const list = document.getElementById('servicios-list');
       list.innerHTML = data.servicios.map((servicio) => `
         <article class="card">
+          <img src="${servicio.imagen}" alt="${servicio.nombre} en Touch Fix Puebla" class="card-image" width="640" height="360" loading="lazy">
           <div class="service-icon"><i class="bi ${servicio.icono}"></i></div>
           <h3>${servicio.nombre}</h3>
           <p>${servicio.descripcion}</p>
